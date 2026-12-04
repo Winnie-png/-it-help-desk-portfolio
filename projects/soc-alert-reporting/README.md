@@ -4,8 +4,7 @@
 
 This project documents my practical learning from the TryHackMe SOC L1 Alert Reporting room. The focus was on writing clear security alert reports, documenting evidence, classifying alerts, escalating incidents, and communicating findings to the appropriate teams.
 
-**Platform:** TryHackMe  
-**Room:** SOC L1 Alert Reporting  
+**TryHackMe room:** [SOC L1 Alert Reporting](https://tryhackme.com/room/socl1alertreporting)
 **Completion date:** 4 December 2026  
 **Status:** Completed (100%)
 
